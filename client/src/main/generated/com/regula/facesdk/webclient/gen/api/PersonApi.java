@@ -86,6 +86,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return image ID. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -190,6 +191,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return image ID. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -218,6 +220,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return image ID. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -247,6 +250,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return image ID. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -277,6 +281,7 @@ public class PersonApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
    * </table>
    */
@@ -369,6 +374,7 @@ public class PersonApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
    * </table>
    */
@@ -393,6 +399,7 @@ public class PersonApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
    * </table>
    */
@@ -418,6 +425,7 @@ public class PersonApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
    * </table>
    */
@@ -447,6 +455,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId or image with the imageId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -551,6 +560,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId or image with the imageId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -577,6 +587,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId or image with the imageId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -605,6 +616,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId or image with the imageId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -634,6 +646,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -728,6 +741,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -751,6 +765,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -775,6 +790,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -804,6 +820,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -913,6 +930,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -943,6 +961,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -974,6 +993,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1007,6 +1027,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all person images. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1116,6 +1137,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all person images. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1146,6 +1168,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all person images. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1177,6 +1200,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return all person images. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1209,6 +1233,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return image. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1314,6 +1339,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return image. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1341,6 +1367,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return image. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1370,6 +1397,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return image. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1400,6 +1428,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1495,6 +1524,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1519,6 +1549,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1544,6 +1575,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return person. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1573,6 +1605,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1676,6 +1709,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1702,6 +1736,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1730,6 +1765,7 @@ public class PersonApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Person with the personId is not found. </td><td>  -  </td></tr>
    * </table>
    */

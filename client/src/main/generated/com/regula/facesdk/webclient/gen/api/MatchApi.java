@@ -81,6 +81,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the coordinates of the detected faces are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -191,6 +192,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the coordinates of the detected faces are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -233,6 +235,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the coordinates of the detected faces are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -276,6 +279,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the coordinates of the detected faces are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -303,6 +307,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -409,6 +414,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -447,6 +453,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -486,6 +493,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -513,6 +521,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -610,6 +619,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -640,6 +650,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */
@@ -671,6 +682,7 @@ public class MatchApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; the compare results are returned. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 403 </td><td> Bad license. Either the server or request does not contain a valid license. </td><td>  -  </td></tr>
    * </table>
    */

@@ -78,6 +78,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call deleteLivenessTransactionCall(
@@ -117,7 +118,7 @@ public class Liveness20Api {
       localVarQueryParams.addAll(localVarApiClient.parameterToPair("tag", tag));
     }
 
-    final String[] localVarAccepts = {};
+    final String[] localVarAccepts = {"application/json"};
     final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
     if (localVarAccept != null) {
       localVarHeaderParams.put("Accept", localVarAccept);
@@ -169,6 +170,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public void deleteLivenessTransaction(
@@ -193,6 +195,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public ApiResponse<Void> deleteLivenessTransactionWithHttpInfo(
@@ -219,6 +222,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call deleteLivenessTransactionAsync(
@@ -244,6 +248,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Get liveness transaction info </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call getLivenessTransactionInfoCall(
@@ -350,6 +355,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Get liveness transaction info </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public TransactionInfo getLivenessTransactionInfo(@javax.annotation.Nonnull UUID transactionId)
@@ -391,6 +397,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Get liveness transaction info </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public ApiResponse<TransactionInfo> getLivenessTransactionInfoWithHttpInfo(
@@ -432,6 +439,7 @@ public class Liveness20Api {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Get liveness transaction info </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call getLivenessTransactionInfoAsync(

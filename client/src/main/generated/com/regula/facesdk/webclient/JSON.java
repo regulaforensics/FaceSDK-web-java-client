@@ -327,6 +327,12 @@ public class JSON {
     gsonBuilder.registerTypeAdapterFactory(
         new com.regula.facesdk.webclient.gen.model.ImagePageItems.CustomTypeAdapterFactory());
     gsonBuilder.registerTypeAdapterFactory(
+        new com.regula.facesdk.webclient.gen.model.LoginError.CustomTypeAdapterFactory());
+    gsonBuilder.registerTypeAdapterFactory(
+        new com.regula.facesdk.webclient.gen.model.LoginRequest.CustomTypeAdapterFactory());
+    gsonBuilder.registerTypeAdapterFactory(
+        new com.regula.facesdk.webclient.gen.model.LoginResponse.CustomTypeAdapterFactory());
+    gsonBuilder.registerTypeAdapterFactory(
         new com.regula.facesdk.webclient.gen.model.MatchAndSearchRequest
             .CustomTypeAdapterFactory());
     gsonBuilder.registerTypeAdapterFactory(
