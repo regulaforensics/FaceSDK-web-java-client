@@ -82,6 +82,7 @@ public class SearchApi {
    * <tr><td> 200 </td><td> Successful operation; the search result is returned. </td><td>  -  </td></tr>
    * <tr><td> 201 </td><td> New person created with the search photo and the data specified. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call searchCall(
@@ -184,6 +185,7 @@ public class SearchApi {
    * <tr><td> 200 </td><td> Successful operation; the search result is returned. </td><td>  -  </td></tr>
    * <tr><td> 201 </td><td> New person created with the search photo and the data specified. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public SearchResult search(
@@ -214,6 +216,7 @@ public class SearchApi {
    * <tr><td> 200 </td><td> Successful operation; the search result is returned. </td><td>  -  </td></tr>
    * <tr><td> 201 </td><td> New person created with the search photo and the data specified. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public ApiResponse<SearchResult> searchWithHttpInfo(
@@ -245,6 +248,7 @@ public class SearchApi {
    * <tr><td> 200 </td><td> Successful operation; the search result is returned. </td><td>  -  </td></tr>
    * <tr><td> 201 </td><td> New person created with the search photo and the data specified. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call searchAsync(

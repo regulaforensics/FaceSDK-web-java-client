@@ -15,6 +15,7 @@ src/main/generated/com/regula/facesdk/webclient/auth/ApiKeyAuth.java
 src/main/generated/com/regula/facesdk/webclient/auth/Authentication.java
 src/main/generated/com/regula/facesdk/webclient/auth/HttpBasicAuth.java
 src/main/generated/com/regula/facesdk/webclient/auth/HttpBearerAuth.java
+src/main/generated/com/regula/facesdk/webclient/gen/api/AuthorizationApi.java
 src/main/generated/com/regula/facesdk/webclient/gen/api/GroupApi.java
 src/main/generated/com/regula/facesdk/webclient/gen/api/HealthcheckApi.java
 src/main/generated/com/regula/facesdk/webclient/gen/api/Liveness20Api.java
@@ -72,6 +73,9 @@ src/main/generated/com/regula/facesdk/webclient/gen/model/ImagePage.java
 src/main/generated/com/regula/facesdk/webclient/gen/model/ImagePageItems.java
 src/main/generated/com/regula/facesdk/webclient/gen/model/ImageSource.java
 src/main/generated/com/regula/facesdk/webclient/gen/model/LivenessType.java
+src/main/generated/com/regula/facesdk/webclient/gen/model/LoginError.java
+src/main/generated/com/regula/facesdk/webclient/gen/model/LoginRequest.java
+src/main/generated/com/regula/facesdk/webclient/gen/model/LoginResponse.java
 src/main/generated/com/regula/facesdk/webclient/gen/model/MatchAndSearchRequest.java
 src/main/generated/com/regula/facesdk/webclient/gen/model/MatchAndSearchRequestImagesItem.java
 src/main/generated/com/regula/facesdk/webclient/gen/model/MatchAndSearchResponse.java

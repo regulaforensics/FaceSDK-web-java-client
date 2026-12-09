@@ -14,12 +14,17 @@ public class SearchApi extends com.regula.facesdk.webclient.gen.api.SearchApi {
     super();
   }
 
-  public SearchResult search(SearchRequest searchRequest, String xRequestID, Boolean withImages)
+  public SearchResult search(
+      @javax.annotation.Nonnull SearchRequest searchRequest,
+      @javax.annotation.Nullable String xRequestID,
+      @javax.annotation.Nullable Boolean withImages)
       throws ApiException {
     return super.search(searchRequest, xRequestID, withImages);
   }
 
-  public SearchResult search(SearchRequest searchRequest) throws ApiException {
+  public SearchResult search(
+      @javax.annotation.Nonnull SearchRequest searchRequest)
+      throws ApiException {
     return super.search(searchRequest, "", false);
   }
 }

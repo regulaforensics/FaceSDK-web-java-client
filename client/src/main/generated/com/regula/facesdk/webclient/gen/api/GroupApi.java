@@ -82,6 +82,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call createGroupCall(
@@ -174,6 +175,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public Group createGroup(
@@ -198,6 +200,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public ApiResponse<Group> createGroupWithHttpInfo(
@@ -223,6 +226,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 201 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call createGroupAsync(
@@ -249,6 +253,7 @@ public class GroupApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -342,6 +347,7 @@ public class GroupApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -364,6 +370,7 @@ public class GroupApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -387,6 +394,7 @@ public class GroupApi {
    * <caption>Response Details</caption>
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -415,6 +423,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call getAllGroupsCall(
@@ -512,6 +521,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public GroupPage getAllGroups(
@@ -538,6 +548,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public ApiResponse<GroupPage> getAllGroupsWithHttpInfo(
@@ -565,6 +576,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all groups. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * </table>
    */
   public okhttp3.Call getAllGroupsAsync(
@@ -595,6 +607,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all persons. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId or persons with the personIds are not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -704,6 +717,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all persons. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId or persons with the personIds are not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -734,6 +748,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all persons. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId or persons with the personIds are not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -765,6 +780,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation, return all persons. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId or persons with the personIds are not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -796,6 +812,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -891,6 +908,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -915,6 +933,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -940,6 +959,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 200 </td><td> Successful operation; return group. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -969,6 +989,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1072,6 +1093,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1098,6 +1120,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1126,6 +1149,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1156,6 +1180,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1259,6 +1284,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1285,6 +1311,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */
@@ -1313,6 +1340,7 @@ public class GroupApi {
    * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
    * <tr><td> 204 </td><td> Successful operation, return nothing. </td><td>  -  </td></tr>
    * <tr><td> 400 </td><td> Bad request. Check your input data. </td><td>  -  </td></tr>
+   * <tr><td> 401 </td><td> The token is invalid or authentication failed. </td><td>  -  </td></tr>
    * <tr><td> 404 </td><td> Group with the groupId is not found. </td><td>  -  </td></tr>
    * </table>
    */

@@ -6,6 +6,7 @@ import com.regula.facesdk.webclient.api.Liveness20Api;
 import com.regula.facesdk.webclient.api.MatchApi;
 import com.regula.facesdk.webclient.api.PersonApi;
 import com.regula.facesdk.webclient.api.SearchApi;
+import com.regula.facesdk.webclient.api.AuthorizationApi;
 
 public class FaceSdk {
   public final MatchApi matchApi;
@@ -14,6 +15,7 @@ public class FaceSdk {
   public final SearchApi searchApi;
   public final Liveness20Api liveness20Api;
   public final HealthcheckApi healthcheckApi;
+  public final AuthorizationApi authorizationApi;
   private ApiClient apiClient;
 
   public FaceSdk() {
@@ -44,6 +46,7 @@ public class FaceSdk {
     this.searchApi = new SearchApi(apiClient);
     this.liveness20Api = new Liveness20Api(apiClient);
     this.healthcheckApi = new HealthcheckApi(apiClient);
+    this.authorizationApi = new AuthorizationApi(apiClient);
   }
 
   public ApiClient getApiClient() {

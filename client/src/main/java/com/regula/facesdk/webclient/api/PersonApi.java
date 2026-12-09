@@ -16,87 +16,137 @@ public class PersonApi extends com.regula.facesdk.webclient.gen.api.PersonApi {
     super();
   }
 
-  public Person createPerson(PersonFields personFields, String xRequestID) throws ApiException {
+  public Person createPerson(
+      @javax.annotation.Nonnull PersonFields personFields,
+      @javax.annotation.Nullable String xRequestID)
+      throws ApiException {
     if (personFields.getMetadata() == null) personFields.setMetadata(new HashMap<String, Object>());
     return super.createPerson(personFields, xRequestID);
   }
 
-  public Person createPerson(PersonFields personFields) throws ApiException {
+  public Person createPerson(
+      @javax.annotation.Nonnull PersonFields personFields)
+      throws ApiException {
     if (personFields.getMetadata() == null) personFields.setMetadata(new HashMap<String, Object>());
     return this.createPerson(personFields, "");
   }
 
   public AddImageToPersonResponse addImageToPerson(
-      UUID personId, AddImageToPersonRequest imageFields, String xRequestID) throws ApiException {
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nonnull AddImageToPersonRequest imageFields,
+      @javax.annotation.Nullable String xRequestID)
+      throws ApiException {
     return super.addImageToPerson(personId, imageFields, xRequestID);
   }
 
   public AddImageToPersonResponse addImageToPerson(
-      UUID personId, AddImageToPersonRequest imageFields) throws ApiException {
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nonnull AddImageToPersonRequest imageFields)
+      throws ApiException {
     return addImageToPerson(personId, imageFields, "");
   }
 
-  public void deleteImageOfPerson(String imageId, UUID personId, String xRequestID)
+  public void deleteImageOfPerson(
+      @javax.annotation.Nonnull String imageId,
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nullable String xRequestID)
       throws ApiException {
     super.deleteImageOfPerson(personId, imageId, xRequestID);
   }
 
-  public void deleteImageOfPerson(String imageId, UUID personId) throws ApiException {
+  public void deleteImageOfPerson(
+      @javax.annotation.Nonnull String imageId,
+      @javax.annotation.Nonnull UUID personId)
+      throws ApiException {
     this.deleteImageOfPerson(imageId, personId, "");
   }
 
-  public void deletePerson(UUID personId, String xRequestID) throws ApiException {
+  public void deletePerson(
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nullable String xRequestID)
+      throws ApiException {
     super.deletePerson(personId, xRequestID);
   }
 
-  public void deletePerson(UUID personId) throws ApiException {
+  public void deletePerson(
+      @javax.annotation.Nonnull UUID personId)
+      throws ApiException {
     this.deletePerson(personId, "");
   }
 
   public GroupPage getAllGroupsByPersonId(
-      Integer page, Integer size, UUID personId, String xRequestID) throws ApiException {
+      @javax.annotation.Nonnull Integer page,
+      @javax.annotation.Nonnull Integer size,
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nullable String xRequestID)
+      throws ApiException {
     return super.getAllGroupsByPersonId(personId, xRequestID, page, size);
   }
 
-  public GroupPage getAllGroupsByPersonId(Integer page, Integer size, UUID personId)
+  public GroupPage getAllGroupsByPersonId(
+      @javax.annotation.Nonnull Integer page,
+      @javax.annotation.Nonnull Integer size,
+      @javax.annotation.Nonnull UUID personId)
       throws ApiException {
     return this.getAllGroupsByPersonId(page, size, personId, "");
   }
 
   public ImagePage getAllImagesByPersonId(
-      Integer page, Integer size, UUID personId, String xRequestID) throws ApiException {
+      @javax.annotation.Nonnull Integer page,
+      @javax.annotation.Nonnull Integer size,
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nullable String xRequestID)
+      throws ApiException {
     return super.getAllImagesByPersonId(personId, xRequestID, page, size);
   }
 
-  public ImagePage getAllImagesByPersonId(Integer page, Integer size, UUID personId)
+  public ImagePage getAllImagesByPersonId(
+      @javax.annotation.Nonnull Integer page,
+      @javax.annotation.Nonnull Integer size,
+      @javax.annotation.Nonnull UUID personId)
       throws ApiException {
     return this.getAllImagesByPersonId(page, size, personId, "");
   }
 
-  public File getImageOfPerson(String imageId, UUID personId, String xRequestID)
+  public File getImageOfPerson(
+      @javax.annotation.Nonnull String imageId,
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nullable String xRequestID)
       throws ApiException {
     return super.getImageOfPerson(personId, imageId, xRequestID);
   }
 
-  public File getImageOfPerson(String imageId, UUID personId) throws ApiException {
+  public File getImageOfPerson(
+      @javax.annotation.Nonnull String imageId,
+      @javax.annotation.Nonnull UUID personId)
+      throws ApiException {
     return this.getImageOfPerson(imageId, personId, "");
   }
 
-  public Person getPerson(UUID personId, String xRequestID) throws ApiException {
+  public Person getPerson(
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nullable String xRequestID)
+      throws ApiException {
     return super.getPerson(personId, xRequestID);
   }
 
-  public Person getPerson(UUID personId) throws ApiException {
+  public Person getPerson(@javax.annotation.Nonnull UUID personId) throws ApiException {
     return this.getPerson(personId, "");
   }
 
-  public void updatePerson(UUID personId, PersonToUpdateFields personFields, String xRequestID)
+  public void updatePerson(
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nonnull PersonToUpdateFields personFields,
+      @javax.annotation.Nullable String xRequestID)
       throws ApiException {
     if (personFields.getMetadata() == null) personFields.setMetadata(new HashMap<String, Object>());
     super.updatePerson(personId, personFields, xRequestID);
   }
 
-  public void updatePerson(UUID personId, PersonToUpdateFields personFields) throws ApiException {
+  public void updatePerson(
+      @javax.annotation.Nonnull UUID personId,
+      @javax.annotation.Nonnull PersonToUpdateFields personFields)
+      throws ApiException {
     if (personFields.getMetadata() == null) personFields.setMetadata(new HashMap<String, Object>());
     super.updatePerson(personId, personFields, "");
   }
