@@ -21,6 +21,8 @@ public class Main {
         byte[] face2 = readFile("face_2.jpg");
 
         var sdk = new FaceSdk(apiBasePath);
+        // Set headers
+        // sdk.getApiClient().addDefaultHeader("Authentication", "value");
 
         var matchImage1 = new MatchImage().index(0).data(face1).type(ImageSource.LIVE);
         var matchImage2 = new MatchImage().index(1).data(face1).type(ImageSource.DOCUMENT_RFID);
